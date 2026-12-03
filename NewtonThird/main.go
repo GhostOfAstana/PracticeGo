@@ -15,4 +15,3 @@ func main() {
 }
 
 // This program demonstrates Newton's Third Law of Motion, which states that for every action, there is an equal and opposite reaction.
-// The `NewtonThird` function takes a force as input and returns the negative of that force, representing the reaction force.
