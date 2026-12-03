@@ -13,5 +13,3 @@ func main() {
 	fmt.Println("Action:", action, "N")
 	fmt.Println("Reaction:", reaction, "N")
 }
-
-// This program demonstrates Newton's Third Law of Motion, which states that for every action, there is an equal and opposite reaction.
