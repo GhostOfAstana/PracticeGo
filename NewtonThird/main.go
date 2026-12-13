@@ -13,5 +13,3 @@ func main() {
 	fmt.Println("Action:", action, "N")
 	fmt.Println("Reaction:", reaction, "N")
 }
-
-// Теория мощности Таэквон-До (Taekwondo Power Theory) утверждает, что сила удара в боевых искусствах, таких как тхэквондо,
