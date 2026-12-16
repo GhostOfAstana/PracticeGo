@@ -17,4 +17,3 @@ func main() {
 // Закон Ньютона о действии и противодействии гласит, что на каждое действие есть равное и противоположное противодействие.
 // В данном коде функция NewtonThird принимает силу действия и возвращает противоположную силу реакции.
 // В функции main задается сила действия, вызывается функция NewtonThird для получения силы реакции, и результаты выводятся на экран.
-// The code demonstrates Newton's Third Law of Motion, which states that for every action, there is an equal and opposite reaction.
