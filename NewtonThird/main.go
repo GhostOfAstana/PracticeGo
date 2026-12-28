@@ -13,5 +13,3 @@ func main() {
 	fmt.Println("Action:", action, "N")
 	fmt.Println("Reaction:", reaction, "N")
 }
-
-// Мы живем в мире, где каждое действие вызывает равное и противоположное противодействие.
